@@ -1,0 +1,6 @@
+*.pye
+*.pyc
+env/
+__pycache__\
+*.wav
+*.pt
